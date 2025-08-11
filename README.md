@@ -31,11 +31,11 @@ CSV files are commonly used for data exchange because they are simple and widely
 
 When working with CSV files in R, you can read them from:
 
-The same directory as your project or script.
+1. The same directory as your project or script.
 
-A different folder on your computer using the full file path.
+2. A different folder on your computer using the full file path.
 
-An online source, such as a file hosted on GitHub, using its direct link.
+3. An online source, such as a file hosted on GitHub, using its direct link.
 
 ### Excel Files
 
@@ -45,16 +45,16 @@ When working with Excel files in R, you can:
 
 Read data from the default first sheet.
 
-Specify a sheet name or number to read from a particular sheet.
+1. Specify a sheet name or number to read from a particular sheet.
 
-Read from files stored locally or from a direct download link online.
+2. Read from files stored locally or from a direct download link online.
 
 ## Good Practices for Both File Types
 
-Keep your data files organized in a dedicated data folder inside your project.
+1. Keep your data files organized in a dedicated data folder inside your project.
 
-Always check your current working directory to ensure R is looking in the right place.
+2. Always check your current working directory to ensure R is looking in the right place.
 
-Use relative paths for file locations when possible so your project is portable.
+3. Use relative paths for file locations when possible so your project is portable.
 
-After importing, always inspect the first few rows, the structure, and the summary statistics of your dataset to confirm it loaded correctly.
+4. After importing, always inspect the first few rows, the structure, and the summary statistics of your dataset to confirm it loaded correctly.
